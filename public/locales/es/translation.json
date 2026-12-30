@@ -34,13 +34,6 @@
       "description": "Formando parte del equipo de investigación y desarrollo fui probando distintas tecnologías y elaborando distintos proyectos, los cuales luego eran utilizados como herramientas por el equipo de desarrollo de la consultoría.",
       "tools": "React Native, React, Node.js, SQL, NoSQL, Python, TensorFlow, Keras, Selenium WebDriver",
       "timeframe": "2017 - 2018"
-    },
-    "job0": {
-      "position": "Desarrollador full stack independiente",
-      "company": "RungeBot",
-      "description": "Creé y desarrollo RungeBot (ver Proyectos): app de escritorio, panel web, backend y base de datos, con desarrollo asistido por IA.",
-      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite",
-      "timeframe": "2026 - Actualidad"
     }
   },
   "projects": {
@@ -48,7 +41,7 @@
     "website": "Web",
     "project1": {
       "title": "RungeBot",
-      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux: comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe, e IA.",
+      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux: comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe, e IA. Publicado en 2026 en la Microsoft Store.",
       "link": "https://rungebot.app",
       "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite"
     }
