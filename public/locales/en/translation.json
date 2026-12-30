@@ -36,10 +36,10 @@
       "timeframe": "2017 - 2018"
     },
     "job0": {
-      "position": "Freelance Full Stack Developer",
-      "company": "Freelance",
-      "description": "Full stack freelance work with AI-assisted development. I also build RungeBot, my own product.",
-      "tools": "TypeScript, Node.js, NestJS, React, Electron",
+      "position": "Independent Full Stack Developer",
+      "company": "RungeBot",
+      "description": "I created and build RungeBot (see Projects): desktop app, web panel, backend and database, with AI-assisted development.",
+      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite",
       "timeframe": "2026 - Present"
     }
   },

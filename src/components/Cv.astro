@@ -3,7 +3,10 @@
 import { MAIL, GITHUB, LINKEDIN, PORTFOLIO } from '../data/contact';
 
 const jobs = [
-  ['Full Stack Developer', 'Freelance', '2026 – Present', ['Full stack freelance work with AI-assisted development, including RungeBot, my own product (see Projects).'], 'TypeScript, Node.js, NestJS, React, Electron'],
+  ['Independent Full Stack Developer', 'RungeBot', '2026 – Present', [
+    'Created RungeBot (https://rungebot.app), a free Twitch chat bot for Windows and Linux: chat commands, OBS alerts, song requests, chat giveaways and AI features.',
+    'Build its desktop app, web panel, backend and database, using AI-assisted development.',
+  ], 'TypeScript, Node.js, NestJS, React, Electron, SQLite, WebSockets'],
   ['Senior Software Engineer', 'Buenbit by Nexo', '2021 – 2026', [
     'Web and mobile development for one of the largest crypto exchanges in Argentina.',
     "Worked on the app redesign.",
@@ -40,7 +43,7 @@ const skills = [
   </header>
 
   <h2>Summary</h2>
-  <p>Senior Software Engineer and JavaScript full stack developer working with React Native, React and Node.js (NestJS, Express). Computer Engineer with experience in crypto exchange, supply chain and consulting projects, working on mobile, web and backend. Currently freelancing as a full stack developer with AI-assisted development.</p>
+  <p>Senior Software Engineer and JavaScript full stack developer working with React Native, React and Node.js (NestJS, Express). Computer Engineer with experience in crypto exchange, supply chain and consulting projects, working on mobile, web and backend. Currently building RungeBot as an independent developer, with AI-assisted development.</p>
 
   <h2>Skills</h2>
   {skills.map(([name, list]) => <p><b>{name}:</b> {list}</p>)}
@@ -53,13 +56,6 @@ const skills = [
       <p><b>Technologies:</b> {stack}</p>
     </section>
   ))}
-
-  <h2>Projects</h2>
-  <section>
-    <h3>RungeBot — Twitch chat bot<span><a href="https://rungebot.app">https://rungebot.app</a></span></h3>
-    <ul><li>Free desktop app for Windows and Linux with chat commands, OBS alerts, song requests, chat giveaways and AI features.</li></ul>
-    <p><b>Technologies:</b> TypeScript, Node.js, NestJS, React, Electron, SQLite, WebSockets</p>
-  </section>
 
   <h2>Education</h2>
   <h3>Computer Engineering — Universidad Nacional de La Matanza (UNLaM)<span>2018</span></h3>
