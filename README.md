@@ -28,5 +28,3 @@ npm run build
 - [Tailwind](https://tailwindcss.com)
 - [i18next](https://www.i18next.com)
 - [Icons](https://tabler.io/icons)
-
-Originally based on the [midudev portfolio](https://github.com/midudev/porfolio.dev).
