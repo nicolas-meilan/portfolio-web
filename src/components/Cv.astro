@@ -8,24 +8,22 @@ import { MAIL, GITHUB, LINKEDIN, PORTFOLIO } from '../data/contact';
 const jobs = [
   ['Senior Software Engineer', 'Buenbit by Nexo', '2021 – 2026', [
     "Helped scale the platform from 5 assets (BTC, ETH, DAI, USD and ARS) to 100+.",
-    "Co-led regionalization for Peru and Mexico, in addition to Argentina, with senior engineers from other teams.",
-    "Co-led performance improvements with senior engineers from other teams.",
-    "Helped integrate external providers: DevRev's AI chatbot and MetaMap identity verification (KYC).",
-    'Web and mobile development for one of the largest crypto exchanges in Argentina.',
-    "Worked on the app redesign.",
+    'Co-led regionalization for Peru and Mexico with senior engineers from other teams.',
+    'Co-led performance improvements across teams.',
+    "Helped integrate DevRev's AI chatbot and MetaMap identity verification (KYC).",
+    "Developed web and mobile features for one of Argentina's largest crypto exchanges, including the app redesign.",
   ], 'React Native, React, Node.js, NestJS, MySQL, PostgreSQL'],
-  ['Senior Software Engineer', 'Elementum', '2019 – 2021', ['Web and mobile development for a US-based supply chain company.'], 'React Native, React, Node.js, Express, MongoDB'],
-  ['Semi Senior Software Engineer', 'Novatech Solutions / Phinxlab', '2018 – 2019', ['Delivered and managed consultancy projects for third-party clients across frontend, backend and mobile.'], 'React Native, React, Node.js, Firebase, SQL databases, MongoDB'],
-  ['Junior Software Engineer', 'C&S Informática', '2017 – 2018', ['Research and development: tested technologies and built projects that the development team then used as tools.'], 'React Native, React, Node.js, SQL and NoSQL databases, Python, TensorFlow, Keras, Selenium WebDriver'],
+  ['Senior Software Engineer', 'Elementum', '2019 – 2021', ['Developed web and mobile applications for a US-based supply chain company.'], 'React Native, React, Node.js, Express, MongoDB'],
+  ['Semi Senior Software Engineer', 'Novatech Solutions / Phinxlab', '2018 – 2019', ['Delivered and managed consulting projects for third-party clients across frontend, backend and mobile.'], 'React Native, React, Node.js, Firebase, SQL databases, MongoDB'],
+  ['Junior Software Engineer', 'C&S Informática', '2017 – 2018', ['Researched technologies and built tools later used by the development team.'], 'React Native, React, Node.js, SQL and NoSQL databases, Python, TensorFlow, Keras, Selenium WebDriver'],
 ] as const;
 const skills = [
-  ['Core', 'React Native, React, Node.js, JavaScript Full Stack'],
-  ['Languages', 'JavaScript, TypeScript, Python, SQL'],
-  ['Frameworks and tools', 'NestJS, Next.js, Electron, Astro, Tailwind CSS, WebSockets, AI-assisted development, Express'],
-  ['Databases', 'MySQL, PostgreSQL, MongoDB, SQLite, Firebase, SQL and NoSQL'],
-  ['Testing', 'Jest, Vitest, Selenium WebDriver'],
-  ['Machine learning', 'TensorFlow, Keras'],
-  ['Integrations', 'AI chatbots (DevRev), KYC identity verification (MetaMap)'],
+  ['Programming languages', 'TypeScript, JavaScript, Python, SQL'],
+  ['Mobile and frontend', 'React Native, Expo, React, Next.js, Redux, Redux-Saga, TanStack Query (React Query), Zustand, Tailwind CSS, Electron, Astro'],
+  ['Backend', 'Node.js, NestJS, Express, REST APIs, WebSockets, OAuth, JWT, Prisma'],
+  ['Databases', 'PostgreSQL, MySQL, MongoDB, SQLite, Firebase, SQL and NoSQL'],
+  ['Testing and delivery', 'Jest, Vitest, React Testing Library, Playwright, Selenium WebDriver, Git, CI/CD with GitHub Actions'],
+  ['AI', 'Claude Code, AI-assisted development, TensorFlow, Keras'],
   ['Spoken languages', 'Spanish (native), Italian (advanced), English (intermediate)'],
 ];
 ---
@@ -43,7 +41,7 @@ const skills = [
   </header>
 
   <h2>Summary</h2>
-  <p>Senior Software Engineer and JavaScript full stack developer working with React Native, React and Node.js (NestJS, Next.js, Express). Computer Engineer with experience in crypto exchange, supply chain and consulting projects, working on mobile, web and backend.</p>
+  <p>Senior Software Engineer and JavaScript full stack developer building mobile, web and backend products with React Native, React, Node.js and TypeScript in crypto, supply chain and consulting.</p>
 
   <h2>Skills</h2>
   {skills.map(([name, list]) => <p><b>{name}:</b> {list}</p>)}
@@ -62,7 +60,7 @@ const skills = [
     <h3>RungeBot — Twitch chat bot<span>2026</span></h3>
     <ul>
       <li>Desktop app for Windows and Linux, published on the Microsoft Store: <a href="https://rungebot.app">https://rungebot.app</a></li>
-      <li>Chat commands, OBS alerts, song requests, chat giveaways and AI features, built with AI-assisted development.</li>
+      <li>Chat commands, OBS alerts, song requests, chat giveaways and AI features, built with Claude Code, tested with Vitest and Playwright, released with GitHub Actions.</li>
     </ul>
     <p><b>Technologies:</b> TypeScript, Node.js, NestJS, React, Electron, SQLite, WebSockets</p>
   </section>
