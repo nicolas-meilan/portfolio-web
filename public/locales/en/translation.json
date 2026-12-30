@@ -71,5 +71,18 @@
     "dataTitle": "SQL and NoSQL",
     "tools": "Tools",
     "toolsTitle": "AI, testing and delivery"
+  },
+  "stage": {
+    "label": "RungeBot on a stream: the chat fights the Kraken, the AI builds a command and the requested music plays",
+    "stream": "Your stream",
+    "live": "LIVE",
+    "ai": "Artificial Intelligence",
+    "ask": "Create a !dice command that rolls a number from 1 to 6",
+    "command": "!dice",
+    "music": "Music",
+    "song1": "Slow Burn",
+    "by1": "requested by lunaplays",
+    "song2": "No Hurry",
+    "by2": "requested by gonza_tv"
   }
 }
