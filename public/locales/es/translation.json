@@ -1,65 +1,53 @@
 {
   "header": {
     "contact": "Contacto",
-    "languageSwitcher": "Cambiar a inglés"
+    "languageSwitcher": "EN",
+    "cv": "Descargar CV"
   },
   "experience": {
     "title": "Experiencia",
-    "sectionTitle": "Experiencia laboral",
     "job1": {
       "position": "Ingeniero de software SR",
       "company": "Buenbit by Nexo",
-      "description": "Desarrollo web y mobile para uno de los exchanges crypto más grandes de Argentina.",
-      "tools": "(React, React Native, Node, Nest, MySql)",
+      "description": "Desarrollo web y mobile para uno de los exchanges cripto más grandes de Argentina.",
+      "tools": "React Native, React, Node.js, NestJS, MySQL",
       "timeframe": "2021 - 2026"
     },
     "job2": {
       "position": "Ingeniero de software SR",
       "company": "Elementum",
-      "description": "Desarrollo web y mobile para empresa de Supply Chain Estado Unidense.",
-      "tools": "(React, React Native, Node, Express, MongoDB)",
+      "description": "Desarrollo web y mobile para una empresa de supply chain estadounidense.",
+      "tools": "React Native, React, Node.js, Express, MongoDB",
       "timeframe": "2019 - 2021"
     },
     "job3": {
       "position": "Ingeniero de software SSR",
       "company": "Novatech Solutions / Phinxlab",
       "description": "Desarrollo de proyectos por parte de la consultora para terceros, estuve a cargo de front, back y mobile, gestionando la totalidad de los proyectos que tenía a cargo.",
-      "tools": "(React, React Native, Node, Firebase, Bases de datos SQL, MongoDB)",
-      "timeframe": "2018 -2019"
+      "tools": "React Native, React, Node.js, Firebase, SQL, MongoDB",
+      "timeframe": "2018 - 2019"
     },
     "job4": {
       "position": "Ingeniero de software JR",
       "company": "C&S Informática",
-      "description": "Formando parte del equipo de investigacion y desarrollo fui probando distintas tecnologias y elaborando distintos proyectos, los cuales luego eran utilizados como herramientas por el equipo de desarrollo de la consultoría.",
-      "tools": "(React, React Native, Node, Bases de datos SQL y no SQL, Python, Tensorflow, Keras, Selenium Webdriver)",
+      "description": "Formando parte del equipo de investigación y desarrollo fui probando distintas tecnologías y elaborando distintos proyectos, los cuales luego eran utilizados como herramientas por el equipo de desarrollo de la consultoría.",
+      "tools": "React Native, React, Node.js, SQL, NoSQL, Python, TensorFlow, Keras, Selenium WebDriver",
       "timeframe": "2017 - 2018"
     }
   },
   "projects": {
     "title": "Proyectos",
-    "code": "Código",
-    "googlePlay": "Google Play",
     "website": "Web",
     "project1": {
       "title": "RungeBot",
-      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux. Tiene comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe e IA. Hecho con TypeScript, Node, NestJS, React, Electron y SQLite.",
+      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux: comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe, e IA.",
       "link": "https://rungebot.app",
-      "git": "",
-      "androidPlayStore": ""
+      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite"
     }
   },
   "about": {
     "title": "Sobre mí",
     "description": "<p>Soy Nicolás, un apasionado ingeniero en informática graduado de la <strong>UNLaM</strong> en 2018.</p><p><strong>Con más de 10 años de experiencia en el campo del desarrollo de software</strong>, he tenido el privilegio de trabajar en diversas empresas. Durante este tiempo, he perfeccionado mis habilidades en una amplia gama de tecnologías y frameworks, tanto front-end como back-end.</p>"
-  },
-  "presentation": {
-    "greetings": "Hola, Soy Meilan Nicolas",
-    "description": "+10 años de experiencia. <strong>Ingeniero en informática</strong> de Buenos Aires, Argentina. Soy <strong>desarrollador full-stack</strong> especializado en mobile apps con tecnologías JS."
-  },
-  "social": {
-    "git": "Github",
-    "linkedin": "Linkedin",
-    "mail": "Mail"
   },
   "webpage": {
     "title": "Meilan Nicolas, Desarrollador web y mobile",
@@ -67,5 +55,17 @@
   },
   "footer": {
     "codeLink": "Código del portfolio"
+  },
+  "hero": {
+    "title": "Ideas que terminan",
+    "highlight": "en tu teléfono.",
+    "lead": "Soy Nicolás, ingeniero en informática de Buenos Aires. Desarrollo full stack en JavaScript con React Native, React y Node.js.",
+    "contact": "Hablemos"
+  },
+  "skills": {
+    "frontend": "Mobile y web",
+    "backend": "Backend",
+    "data": "Datos",
+    "dataTitle": "SQL y NoSQL"
   }
 }

@@ -1,0 +1,9 @@
+---
+const { list } = Astro.props;
+---
+
+<ul class="flex flex-wrap gap-2 mt-4">
+  {list.split(', ').map((tag: string) => (
+    <li class="text-xs px-3 py-1 rounded-full border border-violet-900/15 dark:border-white/10">{tag}</li>
+  ))}
+</ul>

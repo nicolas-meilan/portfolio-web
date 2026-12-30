@@ -1,0 +1,7 @@
+---
+const { class: className = '', id } = Astro.props;
+---
+
+<div id={id} class={`scroll-m-28 rounded-3xl border p-7 bg-white border-violet-900/10 dark:bg-[#15131f] dark:border-[#2e2a45] ${className}`}>
+  <slot />
+</div>
