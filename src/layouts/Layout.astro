@@ -28,23 +28,15 @@ import Cv from '../components/Cv.astro';
         reveal.observe(element);
       });
     }
-    // The real battle plays only while it is in sight; its picture stays for who prefers no motion or saves data.
-    const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } };
-    if (!still && !connection?.saveData) document.querySelectorAll<HTMLElement>('[data-battle]').forEach((box) => {
-      let frame: HTMLIFrameElement | undefined;
-      new IntersectionObserver(([entry]) => {
-        if (entry.intersectionRatio >= 0.5 && !frame) {
-          frame = document.createElement('iframe');
-          frame.title = '';
-          frame.tabIndex = -1;
-          frame.src = box.dataset.battle!;
-          frame.className = 'absolute inset-0 w-full h-full border-0 pointer-events-none';
-          box.append(frame);
-        } else if (!entry.isIntersecting) {
-          frame?.remove();
-          frame = undefined;
-        }
-      }, { threshold: [0, 0.5] }).observe(box);
+    // The video of each language loads and plays only near the screen; who prefers no motion starts it.
+    const videos = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
+      const video = target as HTMLVideoElement;
+      if (isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }), { rootMargin: '200px' });
+    document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]').forEach((video) => {
+      if (still) video.controls = true;
+      else videos.observe(video);
     });
   </script>
 
@@ -76,6 +68,12 @@ import Cv from '../components/Cv.astro';
 
     .reveal { opacity: 0; translate: 0 24px; }
     .reveal.shown { opacity: 1; translate: 0 0; transition: opacity .5s ease, translate .5s ease, border-color .25s; }
+
+    .gradient-text { background: linear-gradient(90deg, #8b5cf6, #06b6d4, #db2777, #8b5cf6) 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: flow 10s linear infinite; }
+    @keyframes flow { to { background-position: 300% 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .gradient-text { animation: none; }
+    }
 
     @page {
       size: A4;

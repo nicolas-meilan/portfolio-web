@@ -71,16 +71,5 @@
     "dataTitle": "SQL y NoSQL",
     "tools": "Herramientas",
     "toolsTitle": "IA, testing y entrega"
-  },
-  "stage": {
-    "battle": "Sorteo: el chat pelea contra el Kraken",
-    "ai": "Inteligencia artificial",
-    "ask": "Creá un comando !dado que tire un número del 1 al 6",
-    "command": "!dado",
-    "music": "Música",
-    "song1": "Fuego lento",
-    "by1": "la pidió lunaplays",
-    "song2": "Sin apuro",
-    "by2": "la pidió gonza_tv"
   }
 }
