@@ -44,7 +44,7 @@
       "title": "RungeBot",
       "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux. Tiene comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe e IA. Hecho con TypeScript, Node, NestJS, React, Electron y SQLite.",
       "link": "https://rungebot.app",
-      "git": "https://github.com/nicolas-meilan/RungeBot",
+      "git": "",
       "androidPlayStore": ""
     }
   },

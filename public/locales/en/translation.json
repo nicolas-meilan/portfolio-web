@@ -44,7 +44,7 @@
       "title": "RungeBot",
       "description": "Free Twitch chat bot, as a desktop app for Windows and Linux. It has chat commands, OBS alerts, song requests (YouTube or Spotify links), giveaways where the chat fights a boss, and AI. Built with TypeScript, Node, NestJS, React, Electron and SQLite.",
       "link": "https://rungebot.app",
-      "git": "https://github.com/nicolas-meilan/RungeBot",
+      "git": "",
       "androidPlayStore": ""
     }
   },
