@@ -34,6 +34,13 @@
       "description": "As part of the research and development team, I tested different technologies and developed various projects, which were then used as tools by the consultancy's development team.",
       "tools": "React Native, React, Node.js, SQL, NoSQL, Python, TensorFlow, Keras, Selenium WebDriver",
       "timeframe": "2017 - 2018"
+    },
+    "job0": {
+      "position": "Freelance Full Stack Developer",
+      "company": "Freelance",
+      "description": "Full stack freelance work with AI-assisted development. I also build RungeBot, my own product.",
+      "tools": "TypeScript, Node.js, NestJS, React, Electron",
+      "timeframe": "2026 - Present"
     }
   },
   "projects": {
