@@ -2,6 +2,6 @@
 const { class: className = '', id } = Astro.props;
 ---
 
-<div id={id} class={`scroll-m-28 rounded-3xl border p-7 bg-white border-violet-900/10 dark:bg-[#15131f] dark:border-[#2e2a45] ${className}`}>
+<div id={id} data-reveal class={`card scroll-m-28 rounded-3xl border p-7 bg-white/80 border-violet-900/10 dark:bg-[#15131f]/80 dark:border-[#2e2a45] ${className}`}>
   <slot />
 </div>
