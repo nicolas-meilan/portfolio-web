@@ -11,7 +11,8 @@
       "company": "Buenbit by Nexo",
       "description": "Desarrollo web y mobile para uno de los exchanges cripto más grandes de Argentina.",
       "tools": "React Native, React, Node.js, NestJS, MySQL, PostgreSQL",
-      "timeframe": "2021 - 2026"
+      "timeframe": "2021 - 2026",
+      "highlights": "Participé en el rediseño de la app y en la mejora de su performance.\nAyudé a escalar la plataforma de 5 activos (BTC, ETH, DAI, USD y ARS) a más de 100.\nContribuí a la regionalización para Perú y México, además de Argentina.\nContribuí a integrar proveedores externos: el chatbot de IA de DevRev y la verificación de identidad (KYC) de MetaMap."
     },
     "job2": {
       "position": "Ingeniero de software SR",
@@ -47,7 +48,7 @@
   },
   "about": {
     "title": "Sobre mí",
-    "description": "<p>Soy Nicolás, un apasionado ingeniero en informática graduado de la <strong>UNLaM</strong> en 2018.</p><p><strong>Con más de 10 años de experiencia en el campo del desarrollo de software</strong>, he tenido el privilegio de trabajar en diversas empresas. Durante este tiempo, he perfeccionado mis habilidades en una amplia gama de tecnologías y frameworks, tanto front-end como back-end.</p>"
+    "description": "<p>Soy Nicolás, un apasionado ingeniero en informática graduado de la <strong>UNLaM</strong> en 2018.</p><p><strong>Con más de 10 años de experiencia en el campo del desarrollo de software</strong>, he tenido el privilegio de trabajar en diversas empresas. Durante este tiempo, he perfeccionado mis habilidades en una amplia gama de tecnologías y frameworks, tanto front-end como back-end.</p><p>Hablo español (nativo) e inglés (intermedio).</p>"
   },
   "webpage": {
     "title": "Meilan Nicolas, Desarrollador web y mobile",

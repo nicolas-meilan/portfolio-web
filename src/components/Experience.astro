@@ -11,17 +11,23 @@ const jobs = Array.from({ length: 100 }, (_, index) => index)
     company: t(`experience.job${index}.company`),
     description: t(`experience.job${index}.description`),
     tools: t(`experience.job${index}.tools`),
+    highlights: exists(`experience.job${index}.highlights`) ? t(`experience.job${index}.highlights`).split('\n') : [],
     timeframe: t(`experience.job${index}.timeframe`),
   }));
 ---
 
 <h2 id={SectionRoutes.EXPERIENCE} class="scroll-m-6 md:col-span-6 text-3xl font-bold mt-8">{t('experience.title')}</h2>
-{jobs.map(({ position, company, description, tools, timeframe }) => (
-  <Card class="md:col-span-3">
+{jobs.map(({ position, company, description, tools, timeframe, highlights }) => (
+  <Card class={highlights.length ? 'md:col-span-6' : 'md:col-span-2'}>
     <time class="text-sm text-cyan-600 dark:text-cyan-400">{timeframe}</time>
     <h3 class="text-xl font-bold mt-1">{company}</h3>
     <p class="font-semibold">{position}</p>
     <p class="mt-2 opacity-75">{description}</p>
+    {highlights.length > 0 && (
+      <ul class="mt-3 list-disc pl-5 space-y-1 opacity-75">
+        {highlights.map((item) => <li>{item}</li>)}
+      </ul>
+    )}
     <Tags list={tools} />
   </Card>
 ))}
