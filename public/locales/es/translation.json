@@ -10,7 +10,7 @@
       "position": "Ingeniero de software SR",
       "company": "Buenbit by Nexo",
       "description": "Desarrollo web y mobile para uno de los exchanges cripto más grandes de Argentina.",
-      "tools": "React Native, React, Node.js, NestJS, MySQL",
+      "tools": "React Native, React, Node.js, NestJS, MySQL, PostgreSQL",
       "timeframe": "2021 - 2026"
     },
     "job2": {
