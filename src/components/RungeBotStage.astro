@@ -5,21 +5,21 @@ import '@fontsource/inter/latin-500.css';
 import '@fontsource/inter/latin-600.css';
 import '@fontsource/inter/latin-700.css';
 
-// The first screen of rungebot.app, with the same pieces, colours and motion: the real Kraken battle,
-// the AI that builds a command the chat then uses, and the music the chat asked for.
+// The first screen of rungebot.app: a recording of the Kraken battle (the battle alone), and over it the
+// AI and Music windows as real text, so they stay sharp, each one floating.
 const lang = i18next.language;
-const picture = `${import.meta.env.BASE_URL}/projects/kraken.webp`;
-const battle = `https://rungebot.app/giveaways/kraken/index.html?demo=24&lang=${lang}&volume=0&fps=30`;
+const battle = `${import.meta.env.BASE_URL}/projects/kraken-${lang}`;
 const code = '🎲 {USER.displayName}: {random=(1,6)}';
 ---
 
-<div class="rb" data-stage>
-  <div class="fit">
+<div class="rb">
     <div class="stage" role="img" aria-label={t('stage.label')}>
       <div class="win win-stream" aria-hidden="true">
         <div class="win-top"><i></i><i></i><i></i><span>{t('stage.stream')}</span></div>
-        <div class="battle" data-battle={battle}>
-          <img src={picture} alt="" />
+        <div class="battle">
+          <video data-autoplay muted loop playsinline preload="none" poster={`${battle}.jpg`} width="1092" height="614">
+            <source src={`${battle}.mp4`} type="video/mp4" />
+          </video>
           <span class="live">{t('stage.live')}</span>
           <span class="viewers">👥 128</span>
         </div>
@@ -45,24 +45,22 @@ const code = '🎲 {USER.displayName}: {random=(1,6)}';
         </ol>
       </div>
     </div>
-  </div>
 </div>
 
 <style is:global>
   .rb { container-type: inline-size; color: #ecebf3; line-height: 1.5; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  .rb .fit { width: 578px; padding: 16px; }
-  .rb .stage { position: relative; aspect-ratio: 10 / 9; animation: rb-float 7s ease-in-out infinite; }
+  .rb .stage { position: relative; aspect-ratio: 10 / 9; margin: 16px; }
   .rb .win { position: absolute; background: #14141e; border: 1px solid #31313f; border-radius: 14px; box-shadow: 0 30px 60px -30px #000, 0 0 0 1px #ffffff08; overflow: hidden; }
   .rb .win-top { display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; background: #0f0f18; border-bottom: 1px solid #232332; font-size: 12px; color: #9c9aae; }
   .rb .win-top i { width: 9px; height: 9px; border-radius: 50%; background: #31313f; }
   .rb .win-top span { margin-left: 8px; }
   .rb .win-stream { inset: 0 0 auto; box-shadow: 0 40px 100px -30px #000, 0 0 90px -25px #9146ffa0; }
   .rb .battle { position: relative; aspect-ratio: 16 / 9; }
-  .rb .battle img, .rb .battle iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; pointer-events: none; }
+  .rb .battle video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; pointer-events: none; }
   .rb .live, .rb .viewers { position: absolute; top: 10px; z-index: 1; border-radius: 4px; padding: 2px 7px; font-size: 11px; font-weight: 700; color: #fff; }
   .rb .live { left: 10px; background: #e91916; }
   .rb .viewers { left: 76px; background: #000a; }
-  .rb .win-ai { left: -4%; bottom: 0; width: 55%; }
+  .rb .win-ai { left: -3%; bottom: 0; width: 55%; animation: rb-float 5s ease-in-out infinite; }
   .rb .win-ai .win-top span { background: linear-gradient(to right, #c6a0ff, #f08adb); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 600; }
   .rb .talk { display: grid; gap: 8px; padding: 12px; font-size: 13px; line-height: 1.4; }
   .rb .talk b { color: #7ee2a8; }
@@ -74,7 +72,7 @@ const code = '🎲 {USER.displayName}: {random=(1,6)}';
   .rb .row u { text-decoration: none; color: #7ee2a8; font-weight: 700; }
   .rb .talk.playing > :not(.shown) { visibility: hidden; }
   .rb .talk.playing > .shown { animation: rb-pop .45s ease both; }
-  .rb .win-music { right: -2%; bottom: 5%; width: 40%; }
+  .rb .win-music { right: -2%; bottom: 5%; width: 40%; animation: rb-float 6s ease-in-out -2.5s infinite; }
   .rb .win-music ol { margin: 0; padding: 6px 0; list-style: none; }
   .rb .win-music li { display: flex; align-items: center; gap: 10px; padding: 6px 12px; font-size: 13px; }
   .rb .tile { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; background: #a98bff1f; color: #a98bff; font-size: 12px; font-weight: 600; }
@@ -90,15 +88,15 @@ const code = '🎲 {USER.displayName}: {random=(1,6)}';
 
   /* On a phone, one window after another, at their real size. */
   @container (max-width: 460px) {
-    .rb .fit { width: auto; padding: 0; }
-    .rb .stage { aspect-ratio: auto; animation: none; display: grid; gap: 10px; }
+    .rb .stage { aspect-ratio: auto; margin: 0; display: grid; gap: 14px; }
     .rb .win { position: static; width: auto; }
   }
 
-  @keyframes rb-float { 50% { transform: translateY(-10px); } }
+  @keyframes rb-float { 50% { transform: translateY(-12px); } }
+  @container (max-width: 460px) { @keyframes rb-float { 50% { transform: translateY(-6px); } } }
   @keyframes rb-pop { from { opacity: 0; transform: translateY(8px); } }
   @keyframes rb-wave { from { transform: scaleY(.25); } }
   @media (prefers-reduced-motion: reduce) {
-    .rb .stage, .rb .waves i, .rb .talk > .shown { animation: none; }
+    .rb .win, .rb .waves i, .rb .talk > .shown { animation: none; }
   }
 </style>
