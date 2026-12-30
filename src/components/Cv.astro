@@ -1,0 +1,87 @@
+---
+// The printed page: a one-column CV, always in English, so that automatic filters read it.
+import { MAIL, GITHUB, LINKEDIN, PORTFOLIO } from '../data/contact';
+
+const jobs = [
+  ['Senior Software Engineer', 'Buenbit by Nexo', '2021 – 2026', [
+    'Web and mobile development for one of the largest crypto exchanges in Argentina.',
+    "Worked on the app redesign.",
+    "Helped scale the platform from 5 assets (BTC, ETH, DAI, USD and ARS) to 100+.",
+    "Co-led performance improvements with senior engineers from other teams.",
+    "Co-led regionalization for Peru and Mexico, in addition to Argentina, with senior engineers from other teams.",
+    "Helped integrate external providers: DevRev's AI chatbot and MetaMap identity verification (KYC).",
+  ], 'React Native, React, Node.js, NestJS, MySQL, PostgreSQL'],
+  ['Senior Software Engineer', 'Elementum', '2019 – 2021', ['Web and mobile development for a US-based supply chain company.'], 'React Native, React, Node.js, Express, MongoDB'],
+  ['Semi Senior Software Engineer', 'Novatech Solutions / Phinxlab', '2018 – 2019', ['Delivered and managed consultancy projects for third-party clients across frontend, backend and mobile.'], 'React Native, React, Node.js, Firebase, SQL databases, MongoDB'],
+  ['Junior Software Engineer', 'C&S Informática', '2017 – 2018', ['Research and development: tested technologies and built projects that the development team then used as tools.'], 'React Native, React, Node.js, SQL and NoSQL databases, Python, TensorFlow, Keras, Selenium WebDriver'],
+] as const;
+const skills = [
+  ['Core', 'React Native, React, Node.js, JavaScript Full Stack'],
+  ['Languages', 'JavaScript, TypeScript, Python, SQL'],
+  ['Frameworks and tools', 'NestJS, Express, Electron, Astro, Tailwind CSS, WebSockets, AI-assisted development'],
+  ['Databases', 'MySQL, PostgreSQL, MongoDB, SQLite, Firebase, SQL and NoSQL'],
+  ['Machine learning and testing', 'TensorFlow, Keras, Selenium WebDriver'],
+  ['Integrations', 'AI chatbots (DevRev), KYC identity verification (MetaMap)'],
+  ['Spoken languages', 'Spanish (native), English (intermediate)'],
+];
+---
+
+<article class="cv" lang="en">
+  <header>
+    <div>
+      <h1>Nicolás Meilan</h1>
+      <p class="role">Senior Software Engineer · React Native · React · Node.js · JavaScript Full Stack</p>
+      <p>Buenos Aires, Argentina · <a href={`mailto:${MAIL}`}>{MAIL}</a></p>
+      <p><a href={LINKEDIN}>{LINKEDIN}</a> · <a href={GITHUB}>{GITHUB}</a></p>
+      <p><a href={PORTFOLIO}>{PORTFOLIO}</a></p>
+    </div>
+    <img src={`${import.meta.env.BASE_URL}/me/aboutMe.jpg`} alt="Nicolás Meilan" />
+  </header>
+
+  <h2>Summary</h2>
+  <p>Senior Software Engineer and JavaScript full stack developer working with React Native, React and Node.js (NestJS, Express). Computer Engineer with experience in crypto exchange, supply chain and consulting projects, working on mobile, web and backend.</p>
+
+  <h2>Skills</h2>
+  {skills.map(([name, list]) => <p><b>{name}:</b> {list}</p>)}
+
+  <h2>Work Experience</h2>
+  {jobs.map(([title, company, when, items, stack]) => (
+    <section>
+      <h3>{title} — {company}<span>{when}</span></h3>
+      <ul>{items.map((item) => <li>{item}</li>)}</ul>
+      <p><b>Technologies:</b> {stack}</p>
+    </section>
+  ))}
+
+  <h2>Projects</h2>
+  <section>
+    <h3>RungeBot — Twitch chat bot<span>2026</span></h3>
+    <ul>
+      <li>Desktop app for Windows and Linux, published on the Microsoft Store: <a href="https://rungebot.app">https://rungebot.app</a></li>
+      <li>Chat commands, OBS alerts, song requests, chat giveaways and AI features, built with AI-assisted development.</li>
+    </ul>
+    <p><b>Technologies:</b> TypeScript, Node.js, NestJS, React, Electron, SQLite, WebSockets</p>
+  </section>
+
+  <h2>Education</h2>
+  <h3>Computer Engineering — Universidad Nacional de La Matanza (UNLaM)<span>2018</span></h3>
+</article>
+
+<style is:global>
+  .cv { display: none; }
+
+  @media print {
+    body { margin: 0; background: #fff; }
+    .cv { display: block; color: #111; font: 10.5pt/1.4 Calibri, Carlito, Arial, sans-serif; font-variant-ligatures: none; }
+    .cv a { color: #0b4f9c; text-decoration: none; }
+    .cv header { display: flex; justify-content: space-between; gap: 12pt; }
+    .cv img { width: 30mm; height: 30mm; object-fit: cover; object-position: 50% 30%; border-radius: 4pt; }
+    .cv h1 { font-size: 22pt; font-weight: 700; line-height: 1.1; }
+    .cv .role { font-size: 11.5pt; font-weight: 700; color: #0b4f9c; }
+    .cv h2 { font-size: 11.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1.2pt solid #0b4f9c; margin: 9pt 0 4pt; }
+    .cv h3 { font-size: 11pt; font-weight: 700; display: flex; justify-content: space-between; gap: 8pt; }
+    .cv h3 span { font-weight: 400; }
+    .cv ul { list-style: disc; padding-left: 13pt; }
+    .cv section { margin-bottom: 5pt; break-inside: avoid; }
+  }
+</style>

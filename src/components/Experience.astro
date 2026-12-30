@@ -1,55 +1,33 @@
 ---
-import { t, exists } from "i18next";
+import { t, exists } from 'i18next';
+import Card from './Card.astro';
+import Tags from './Tags.astro';
+import SectionRoutes from '../sectionRoutes';
 
-const experience: {
-  position: string;
-  company: string;
-  description: string;
-  tools: string;
-  timeframe: string;
-}[] = [];
-
-[...new Array(100)].some((_, index) => {
-  const i18nBaseKey = `experience.job${index}`;
-  const existKey = exists(i18nBaseKey);
-
-  if (existKey) {
-    experience.push({
-      position: t(`${i18nBaseKey}.position`),
-      company: t(`${i18nBaseKey}.company`),
-      description: t(`${i18nBaseKey}.description`),
-      tools: t(`${i18nBaseKey}.tools`),
-      timeframe: t(`${i18nBaseKey}.timeframe`),
-    });
-  }
-});
+const jobs = Array.from({ length: 100 }, (_, index) => index)
+  .filter((index) => exists(`experience.job${index}`))
+  .map((index) => ({
+    position: t(`experience.job${index}.position`),
+    company: t(`experience.job${index}.company`),
+    description: t(`experience.job${index}.description`),
+    tools: t(`experience.job${index}.tools`),
+    highlights: exists(`experience.job${index}.highlights`) ? t(`experience.job${index}.highlights`).split('\n') : [],
+    timeframe: t(`experience.job${index}.timeframe`),
+  }));
 ---
 
-<ol class="relative">
-  {experience.map((item) => (
-    <li>
-      <div class="relative mx-12 pb-12 grid before:absolute before:left-[-35px] before:block before:h-full before:border-l-2 dark:before:border-white/40 before:border-black/40 before:content-[''] md:grid-cols-5 md:gap-10 md:space-x-4]">
-        <div class="relative pb-12 md:col-span-2">
-          <div class="sticky top-0">
-            <span class="dark:text-yellow-400 text-yellow-500 -left-[42px] absolute rounded-full text-5xl">
-              &bull;
-            </span>
-            <h3 class="text-xl font-bold dark:text-yellow-400 text-yellow-500">{item.position}</h3>
-            <h4 class="font-semibold text-xl dark:text-white text-black">
-              {item.company}
-            </h4>
-            <time class="p-0 m-0 text-sm dark:text-white/80 text-black/80">
-              {item.timeframe}
-            </time>
-          </div>
-        </div>
-        <div class="relative flex flex-col gap-2 pb-4 dark:text-gray-300 text-gray-700 md:col-span-3">
-          {item.description}
-          <span class="dark:text-yellow-200 text-yellow-500 text-pretty">
-            {item.tools}
-          </span>
-        </div>
-      </div>
-    </li>
-  ))}
-</ol>
+<h2 id={SectionRoutes.EXPERIENCE} class="scroll-m-6 md:col-span-6 text-3xl font-bold mt-8">{t('experience.title')}</h2>
+{jobs.map(({ position, company, description, tools, timeframe, highlights }) => (
+  <Card class={highlights.length ? 'md:col-span-6' : 'md:col-span-2'}>
+    <time class="text-sm text-cyan-600 dark:text-cyan-400">{timeframe}</time>
+    <h3 class="text-xl font-bold mt-1">{company}</h3>
+    <p class="font-semibold">{position}</p>
+    <p class="mt-2 opacity-75">{description}</p>
+    {highlights.length > 0 && (
+      <ul class="mt-3 list-disc pl-5 space-y-1 opacity-75">
+        {highlights.map((item) => <li>{item}</li>)}
+      </ul>
+    )}
+    <Tags list={tools} />
+  </Card>
+))}

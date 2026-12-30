@@ -1,17 +1,13 @@
 ---
 import i18next from 'i18next';
-
 import { defaultLanguage, ignoreLanguages } from '../languages';
-import Pill from './Pill.astro';
 
 // Works only for 2 languages
-const currentLanguage = i18next.language;
-
 const langToRedirect = i18next.languages.find((lang) => (
-  ![currentLanguage, ...ignoreLanguages].includes(lang))
+  ![i18next.language, ...ignoreLanguages].includes(lang))
 ) || defaultLanguage;
 ---
 
-<Pill href={`${import.meta.env.BASE_URL}/${langToRedirect}`} class="opacity-80 transition dark:hover:text-yellow-400 hover:text-yellow-500 hover:bg-transparent hover:opacity-100">
+<a href={`${import.meta.env.BASE_URL}/${langToRedirect}`} class="text-sm font-semibold opacity-80 hover:opacity-100 hover:text-violet-500">
   {i18next.t('header.languageSwitcher')}
-</Pill>
+</a>

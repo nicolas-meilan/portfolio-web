@@ -1,65 +1,54 @@
 {
   "header": {
     "contact": "Contact",
-    "languageSwitcher": "Switch to spanish"
+    "languageSwitcher": "ES",
+    "cv": "Download CV"
   },
   "experience": {
     "title": "Experience",
-    "sectionTitle": "Work experience",
     "job1": {
       "position": "Senior Software Engineer",
       "company": "Buenbit by Nexo",
       "description": "Web and mobile development for one of Argentina's largest crypto exchanges.",
-      "tools": "(React, React Native, Node, Nest, MySql)",
-      "timeframe": "2021 - 2026"
+      "tools": "React Native, React, Node.js, NestJS, MySQL, PostgreSQL",
+      "timeframe": "2021 - 2026",
+      "highlights": "Worked on the app redesign.\nHelped scale the platform from 5 assets (BTC, ETH, DAI, USD and ARS) to 100+.\nCo-led performance improvements with senior engineers from other teams.\nCo-led regionalization for Peru and Mexico, in addition to Argentina, with senior engineers from other teams.\nHelped integrate external providers: DevRev's AI chatbot and MetaMap identity verification (KYC)."
     },
     "job2": {
       "position": "Senior Software Engineer",
       "company": "Elementum",
       "description": "Web and mobile development for a US-based Supply Chain company.",
-      "tools": "(React, React Native, Node, Express, MongoDB)",
+      "tools": "React Native, React, Node.js, Express, MongoDB",
       "timeframe": "2019 - 2021"
     },
     "job3": {
       "position": "Semi Senior Software Engineer",
       "company": "Novatech Solutions / Phinxlab",
       "description": "Development of projects by the consultancy for third parties, I was in charge of front, back, and mobile, managing all the projects I was in charge of.",
-      "tools": "(React, React Native, Node, Firebase, SQL Databases, MongoDB)",
+      "tools": "React Native, React, Node.js, Firebase, SQL, MongoDB",
       "timeframe": "2018 - 2019"
     },
     "job4": {
       "position": "Junior Software Engineer",
       "company": "C&S Informática",
       "description": "As part of the research and development team, I tested different technologies and developed various projects, which were then used as tools by the consultancy's development team.",
-      "tools": "(React, React Native, Node, SQL and NoSQL Databases, Python, Tensorflow, Keras, Selenium Webdriver)",
+      "tools": "React Native, React, Node.js, SQL, NoSQL, Python, TensorFlow, Keras, Selenium WebDriver",
       "timeframe": "2017 - 2018"
     }
   },
   "projects": {
     "title": "Projects",
-    "code": "Code",
-    "googlePlay": "Google Play",
     "website": "Website",
     "project1": {
-      "title": "RungeCoin",
-      "description": "DEFI multichain crypto wallet, Developed to manage crypto assets easily and securely. It allows you to establish double encryption, so as not to depend solely on the operating system when storing your private key, and you can also connect hardware wallets (Ledger) to keep your cryptos safe.",
-      "link": "https://rungecoin.web.app",
-      "git": "https://github.com/nicolas-meilan/RungeCoin",
-      "androidPlayStore": "https://play.google.com/store/apps/details?id=com.RungeCoin"
+      "title": "RungeBot",
+      "description": "Free Twitch chat bot, as a desktop app for Windows and Linux: commands, OBS alerts, song requests (YouTube or Spotify links), giveaways where the chat fights a boss, and AI. Published on the Microsoft Store in 2026.",
+      "link": "https://rungebot.app",
+      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite"
     }
   },
   "about": {
     "title": "About me",
-    "description": "<p>I am Nicolás, a passionate software engineer graduated from UNLaM in 2018.</p><p><strong>With more than 10 years of experience in software development</strong>, I have had the privilege of working in various companies. During this time, I have perfected my skills in a wide range of technologies and frameworks, both front-end and back-end."
-  },
-  "presentation": {
-    "greetings": "Hi! I'm Meilan Nicolas",
-    "description": "+10 years of experience. <strong>Software engineer</strong> from Buenos Aires, Argentina. I am a <strong>full-stack developer</strong> specialized in mobile apps with JS technologies."
-  },
-  "social": {
-      "git": "Github",
-      "linkedin": "Linkedin",
-      "mail": "Mail"
+    "description": "<p>I am Nicolás, a passionate software engineer graduated from UNLaM in 2018.</p><p><strong>With more than 10 years of experience in software development</strong>, I have had the privilege of working in various companies. During this time, I have perfected my skills in a wide range of technologies and frameworks, both front-end and back-end.<p>I speak Spanish (native) and English (intermediate).</p>"
   },
   "webpage": {
     "title": "Meilan Nicolas, Web and Mobile Developer",
@@ -67,5 +56,17 @@
   },
   "footer": {
     "codeLink": "Portfolio code"
+  },
+  "hero": {
+    "title": "Ideas that end up",
+    "highlight": "on your phone.",
+    "lead": "I'm Nicolás, a computer engineer from Buenos Aires. I build full stack JavaScript with React Native, React and Node.js.",
+    "contact": "Let's talk"
+  },
+  "skills": {
+    "frontend": "Mobile and web",
+    "backend": "Backend",
+    "data": "Data",
+    "dataTitle": "SQL and NoSQL"
   }
 }

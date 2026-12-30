@@ -1,18 +1,10 @@
 ---
 import { t } from 'i18next';
-import { Trans } from "astro-i18next/components";
-
-const IMAGE_ALT = "Meilan Sebastian Nicolas";
-const ABOUT_ME_PIC = `${import.meta.env.BASE_URL}/me/aboutMe.jpg`;
+import Card from './Card.astro';
+import SectionRoutes from '../sectionRoutes';
 ---
 
-<article class="flex flex-col items-center justify-center gap-8 md:flex-row">
-  <div
-    class="dark:text-gray-300 text-gray-700 [&>p]:mb-4 dark:[&>p>strong]:text-yellow-400 [&>p>strong]:text-yellow-500 [&>p>strong]:font-normal [&>p>strong]:font-mono text-pretty order-2 md:order-1"
-  >
-    <Trans i18nKey="about.description">
-      {t('about.description')}
-    </Trans>
-  </div>
-  <img src={ABOUT_ME_PIC} alt={IMAGE_ALT} class="size-[200px] order-1 object-cover w-64 h-full p-1 md:order-2 rotate-3 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-yellow-500/10 ring-1 dark:ring-white/30 ring-black/70" style="object-position: 50% 50%">
-</article>
+<h2 id={SectionRoutes.ABOUT} class="scroll-m-6 md:col-span-6 text-3xl font-bold mt-8">{t('about.title')}</h2>
+<Card class="md:col-span-6 [&>p+p]:mt-4 [&_strong]:text-violet-500">
+  <Fragment set:html={t('about.description')} />
+</Card>

@@ -1,5 +1,5 @@
 ---
-import { t } from "i18next";
+import i18next, { t } from "i18next";
 
 import { LIGHT, DARK } from '../components/ThemeSwitch.astro';
 
@@ -7,7 +7,7 @@ const { class: bodyClass } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={i18next.language}>
   <head>
     <meta charset="UTF-8" />
     <meta name="description" content={t("webpage.description")} />
