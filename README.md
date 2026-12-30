@@ -4,7 +4,7 @@
 
 [Portfolio](https://nicolas-meilan.github.io/portfolio-web) · [CV (PDF)](https://nicolas-meilan.github.io/portfolio-web/Meilan-Nicolas-CV.pdf)
 
-My portfolio in English and Spanish, with dark and light themes. The CV is a one-page PDF that every build prints from the site itself.
+My portfolio in English and Spanish, with dark and light themes. The CV is a one-page PDF that every build prints from the site itself, also [without the photo](https://nicolas-meilan.github.io/portfolio-web/Meilan-Nicolas-CV-no-photo.pdf).
 
 ## Development
 
