@@ -7,12 +7,43 @@ import Cv from '../components/Cv.astro';
 ---
 
 <BaseLayout>
-  <div class="print:hidden min-h-screen text-neutral-900 bg-[#f6f5fb] dark:text-[#e8e5f5] dark:bg-[#0b0a12] bg-[radial-gradient(900px_500px_at_75%_0,rgba(109,70,200,0.18),transparent)] bg-no-repeat">
+  <div class="print:hidden relative isolate min-h-screen text-neutral-900 bg-[#f6f5fb] dark:text-[#e8e5f5] dark:bg-[#0b0a12] bg-[radial-gradient(900px_500px_at_75%_0,rgba(109,70,200,0.18),transparent)] bg-no-repeat">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
     <Header />
     <slot />
     <Footer />
   </div>
   <Cv />
+
+  <script>
+    // Without motion (or without JavaScript) everything is simply there.
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) {
+      const reveal = new IntersectionObserver((entries) => entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('shown');
+        reveal.unobserve(entry.target);
+      }), { rootMargin: '0px 0px -40px' });
+      document.querySelectorAll('[data-reveal]').forEach((element) => {
+        element.classList.add('reveal');
+        reveal.observe(element);
+      });
+      document.querySelectorAll<HTMLElement>('.card').forEach((card) => card.addEventListener('pointermove', (event) => {
+        const box = card.getBoundingClientRect();
+        card.style.setProperty('--x', `${event.clientX - box.left}px`);
+        card.style.setProperty('--y', `${event.clientY - box.top}px`);
+      }));
+    }
+    const videos = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
+      const video = target as HTMLVideoElement;
+      if (isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }), { threshold: 0.25 });
+    document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]').forEach((video) => {
+      if (still) video.controls = true;
+      else videos.observe(video);
+    });
+  </script>
 
   <style slot="after-body" is:global>
     :root {
@@ -28,6 +59,31 @@ import Cv from '../components/Cv.astro';
       html {
         scroll-behavior: auto;
       }
+    }
+
+    .aurora { position: absolute; inset: 0; overflow: hidden; z-index: -1; pointer-events: none; }
+    .aurora i { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; opacity: .2; background: radial-gradient(closest-side, #7c3aed, transparent); animation: drift 24s ease-in-out infinite alternate; }
+    .aurora i:nth-child(1) { top: -30vmax; right: -15vmax; }
+    .aurora i:nth-child(2) { top: 35%; left: -35vmax; background: radial-gradient(closest-side, #06b6d4, transparent); animation-delay: -8s; }
+    .aurora i:nth-child(3) { bottom: -20vmax; right: -25vmax; background: radial-gradient(closest-side, #db2777, transparent); animation-delay: -16s; }
+    @keyframes drift { to { transform: translate3d(6vmax, 8vmax, 0) scale(1.15); } }
+
+    .gradient-text { background: linear-gradient(90deg, #8b5cf6, #06b6d4, #db2777, #8b5cf6) 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: flow 10s linear infinite; }
+    .photo { background: linear-gradient(135deg, #8b5cf6, #06b6d4, #db2777, #8b5cf6) 0 0 / 300% 300%; animation: flow 8s linear infinite; }
+    @keyframes flow { to { background-position: 300% 0; } }
+
+    .card { position: relative; transition: transform .25s, border-color .25s, box-shadow .25s; }
+    @media (hover: hover) {
+      .card:hover { border-color: rgba(139, 92, 246, .6); box-shadow: 0 18px 40px -22px rgba(124, 58, 237, .65); }
+      .card::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s; background: radial-gradient(260px circle at var(--x, 50%) var(--y, 0), rgba(139, 92, 246, .12), transparent 70%); }
+      .card:hover::after { opacity: 1; }
+    }
+
+    .reveal { opacity: 0; translate: 0 24px; }
+    .reveal.shown { opacity: 1; translate: 0 0; transition: opacity .6s ease, translate .6s ease, transform .25s, border-color .25s, box-shadow .25s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .aurora i, .gradient-text, .photo { animation: none; }
     }
 
     @page {

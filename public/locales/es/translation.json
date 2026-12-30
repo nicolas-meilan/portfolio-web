@@ -41,9 +41,11 @@
     "website": "Web",
     "project1": {
       "title": "RungeBot",
-      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux: comandos, alertas en OBS, pedidos de música (links de YouTube o Spotify), sorteos donde el chat pelea contra un jefe, e IA. Publicado en 2026 en la Microsoft Store.",
+      "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux. Publicado en 2026 en la Microsoft Store.",
       "link": "https://rungebot.app",
-      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite"
+      "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite",
+      "points": "Sorteos con batalla: el chat pelea contra el Kraken y el último en pie gana.\nIA: le pedís un comando y lo arma, sin código.\nMúsica: el chat pide canciones con links de YouTube o Spotify.\nAlertas en OBS con voz.",
+      "media": "rungebot"
     }
   },
   "about": {
@@ -52,21 +54,23 @@
   },
   "webpage": {
     "title": "Meilan Nicolas, Web and Mobile Developer",
-    "description": "+9 años de experiencia en desarrollo web/mobile, con fuertes bases y conocimientos"
+    "description": "De la idea a producción. Web, mobile y backend con React, React Native y Node.js."
   },
   "footer": {
     "codeLink": "Código del portfolio"
   },
   "hero": {
-    "title": "Ideas que terminan",
-    "highlight": "en tu teléfono.",
-    "lead": "Soy Nicolás, ingeniero en informática de Buenos Aires. Desarrollo full stack en JavaScript con React Native, React y Node.js.",
+    "title": "De la idea",
+    "highlight": "a producción.",
+    "lead": "Soy Nicolás, ingeniero en informática de Buenos Aires. Desarrollo web, mobile y backend con React, React Native y Node.js.",
     "contact": "Hablemos"
   },
   "skills": {
     "frontend": "Mobile y web",
     "backend": "Backend",
     "data": "Datos",
-    "dataTitle": "SQL y NoSQL"
+    "dataTitle": "SQL y NoSQL",
+    "tools": "Herramientas",
+    "toolsTitle": "IA, testing y entrega"
   }
 }

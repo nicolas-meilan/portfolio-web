@@ -13,7 +13,8 @@ const links = [
 ];
 ---
 
-<header class="max-w-6xl mx-auto px-4 py-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+<header class="md:sticky top-0 z-20 backdrop-blur-md bg-[#f6f5fb]/70 dark:bg-[#0b0a12]/70">
+<div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center gap-x-3 md:gap-x-6 gap-y-3">
   <a href="#" class="font-bold text-lg mr-auto">Nicolás Meilan</a>
   <nav class="flex gap-x-5 text-sm order-last w-full justify-center md:order-none md:w-auto">
     {links.map(([href, label]) => (
@@ -25,4 +26,5 @@ const links = [
   </a>
   <LanguageSelector />
   <ThemeSwitch id="themeSwitch" />
+</div>
 </header>
