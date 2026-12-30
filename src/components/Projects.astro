@@ -1,7 +1,6 @@
 ---
-import { t, exists } from 'i18next';
+import i18next, { t, exists } from 'i18next';
 import Card from './Card.astro';
-import RungeBotStage from './RungeBotStage.astro';
 import Tags from './Tags.astro';
 import Link from '../icons/Link.astro';
 import SectionRoutes from '../sectionRoutes';
@@ -14,13 +13,18 @@ const projects = Array.from({ length: 100 }, (_, index) => index)
     points: t(`projects.project${index}.points`).split('\n'),
     link: t(`projects.project${index}.link`),
     tools: t(`projects.project${index}.tools`),
+    media: `${import.meta.env.BASE_URL}/projects/rungebot-${i18next.language}`,
   }));
 ---
 
 <h2 id={SectionRoutes.PROJECTS} data-reveal class="scroll-m-28 md:col-span-6 text-3xl font-bold mt-8">{t('projects.title')}</h2>
-{projects.map(({ title, description, points, link, tools }) => (
+{projects.map(({ title, description, points, link, tools, media }) => (
   <Card class="md:col-span-6 grid gap-8 md:grid-cols-[1.2fr_1fr] items-center">
-    <RungeBotStage link={link} />
+    <a href={link} class="block">
+      <video data-autoplay muted loop playsinline preload="none" poster={`${media}.jpg`} aria-label={title} width="1080" height="926" class="w-full h-auto rounded-2xl">
+        <source src={`${media}.mp4`} type="video/mp4" />
+      </video>
+    </a>
     <div>
       <h3 class="text-3xl font-bold">{title}</h3>
       <p class="mt-3 opacity-75">{description}</p>
