@@ -1,4 +1,7 @@
 ---
+import '@fontsource/carlito/400.css';
+import '@fontsource/carlito/700.css';
+
 // The printed page: a one-column CV, always in English, so that automatic filters read it.
 import { MAIL, GITHUB, LINKEDIN, PORTFOLIO } from '../data/contact';
 
@@ -72,7 +75,7 @@ const skills = [
 
   @media print {
     body { margin: 0; background: #fff; }
-    .cv { display: block; color: #111; font: 10.5pt/1.4 Calibri, Carlito, Arial, sans-serif; font-variant-ligatures: none; }
+    .cv { display: block; padding: 12mm 15mm; color: #111; font: 10.5pt/1.4 Carlito, Calibri, Arial, sans-serif; font-variant-ligatures: none; }
     .cv a { color: #0b4f9c; text-decoration: none; }
     .cv header { display: flex; justify-content: space-between; gap: 12pt; }
     .cv img { width: 30mm; height: 30mm; object-fit: cover; object-position: 50% 30%; border-radius: 4pt; }
