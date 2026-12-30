@@ -19,11 +19,12 @@ const jobs = [
 ] as const;
 const skills = [
   ['Programming languages', 'TypeScript, JavaScript, Python, SQL'],
-  ['Mobile and frontend', 'React Native, Expo, React, Next.js, Redux, Redux-Saga, TanStack Query (React Query), Zustand, Tailwind CSS, Electron, Astro'],
-  ['Backend', 'Node.js, NestJS, Express, REST APIs, WebSockets, OAuth, JWT, Prisma'],
-  ['Databases', 'PostgreSQL, MySQL, MongoDB, SQLite, Firebase, SQL and NoSQL'],
+  ['Mobile and frontend', 'React Native, Expo, React, Next.js, Redux, Redux-Saga, TanStack Query (React Query), Zustand, Tailwind CSS, Electron, Astro, Expo native modules for Android and iOS (built with AI assistance), App Store and Google Play publishing'],
+  ['Backend', 'Node.js, NestJS, Express, REST APIs, WebSockets, OAuth, JWT, Prisma, Microservices'],
+  ['Databases', 'PostgreSQL, MySQL, MongoDB, SQLite, Firebase (Firestore), SQL and NoSQL'],
   ['Testing and delivery', 'Jest, Vitest, React Testing Library, Playwright, Selenium WebDriver, Git, CI/CD with GitHub Actions'],
-  ['AI', 'Claude Code, AI-assisted development, TensorFlow, Keras'],
+  ['Cloud and methodology', 'AWS (S3), Docker, Agile, Scrum'],
+  ['AI', 'Claude Code, Codex, GitHub Copilot, AI-assisted development, TensorFlow, Keras'],
   ['Spoken languages', 'Spanish (native), Italian (advanced), English (intermediate)'],
 ];
 ---
@@ -41,7 +42,7 @@ const skills = [
   </header>
 
   <h2>Summary</h2>
-  <p>Senior Software Engineer and JavaScript full stack developer building mobile, web and backend products with React Native, React, Node.js and TypeScript in crypto, supply chain and consulting.</p>
+  <p>Senior Software Engineer and JavaScript full stack developer with nearly 10 years building mobile, web and backend products with React Native, React, Node.js and TypeScript.</p>
 
   <h2>Skills</h2>
   {skills.map(([name, list]) => <p><b>{name}:</b> {list}</p>)}

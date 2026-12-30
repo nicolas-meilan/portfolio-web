@@ -48,11 +48,11 @@
   },
   "about": {
     "title": "About me",
-    "description": "<p>I am Nicolás, a passionate software engineer graduated from UNLaM in 2018.</p><p><strong>With more than 10 years of experience in software development</strong>, I have had the privilege of working in various companies. During this time, I have perfected my skills in a wide range of technologies and frameworks, both front-end and back-end.<p>I speak Spanish (native), Italian (advanced) and English (intermediate).</p>"
+    "description": "<p>I am Nicolás, a passionate software engineer graduated from UNLaM in 2018.</p><p><strong>With nearly 10 years of experience in software development</strong>, I have had the privilege of working in various companies. During this time, I have perfected my skills in a wide range of technologies and frameworks, both front-end and back-end.<p>I speak Spanish (native), Italian (advanced) and English (intermediate).</p>"
   },
   "webpage": {
     "title": "Meilan Nicolas, Web and Mobile Developer",
-    "description": "+10 years of experience in web/mobile development, with strong foundations and knowledge"
+    "description": "Nearly 10 years of experience in web/mobile development, with strong foundations and knowledge"
   },
   "footer": {
     "codeLink": "Portfolio code"
