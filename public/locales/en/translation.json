@@ -41,11 +41,11 @@
     "googlePlay": "Google Play",
     "website": "Website",
     "project1": {
-      "title": "RungeCoin",
-      "description": "DEFI multichain crypto wallet, Developed to manage crypto assets easily and securely. It allows you to establish double encryption, so as not to depend solely on the operating system when storing your private key, and you can also connect hardware wallets (Ledger) to keep your cryptos safe.",
-      "link": "https://rungecoin.web.app",
-      "git": "https://github.com/nicolas-meilan/RungeCoin",
-      "androidPlayStore": "https://play.google.com/store/apps/details?id=com.RungeCoin"
+      "title": "RungeBot",
+      "description": "Free Twitch chat bot, as a desktop app for Windows and Linux. It has chat commands, OBS alerts, song requests (YouTube or Spotify links), giveaways where the chat fights a boss, and AI. Built with TypeScript, Node, NestJS, React, Electron and SQLite.",
+      "link": "https://rungebot.app",
+      "git": "https://github.com/nicolas-meilan/RungeBot",
+      "androidPlayStore": ""
     }
   },
   "about": {
