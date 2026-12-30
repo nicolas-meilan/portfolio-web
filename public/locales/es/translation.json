@@ -44,8 +44,7 @@
       "description": "Bot de chat para Twitch, gratis, como app de escritorio para Windows y Linux. Publicado en 2026 en la Microsoft Store.",
       "link": "https://rungebot.app",
       "tools": "TypeScript, Node.js, NestJS, React, Electron, SQLite",
-      "points": "Sorteos con batalla: el chat pelea contra el Kraken y el último en pie gana.\nIA: le pedís un comando y lo arma, sin código.\nMúsica: el chat pide canciones con links de YouTube o Spotify.\nAlertas en OBS con voz.",
-      "media": "rungebot"
+      "points": "Sorteos con batalla: el chat pelea contra el Kraken y el último en pie gana.\nIA: le pedís un comando y lo arma, sin código.\nMúsica: el chat pide canciones con links de YouTube o Spotify.\nAlertas en OBS con voz."
     }
   },
   "about": {
@@ -72,5 +71,16 @@
     "dataTitle": "SQL y NoSQL",
     "tools": "Herramientas",
     "toolsTitle": "IA, testing y entrega"
+  },
+  "stage": {
+    "battle": "Sorteo: el chat pelea contra el Kraken",
+    "ai": "Inteligencia artificial",
+    "ask": "Creá un comando !dado que tire un número del 1 al 6",
+    "command": "!dado",
+    "music": "Música",
+    "song1": "Fuego lento",
+    "by1": "la pidió lunaplays",
+    "song2": "Sin apuro",
+    "by2": "la pidió gonza_tv"
   }
 }
